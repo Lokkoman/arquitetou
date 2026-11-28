@@ -18,7 +18,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 129
+      "n": 128
     },
     {
       "label": "Designer de Interiores",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Interiores",
-      "n": 105
+      "n": 104
     },
     {
       "label": "Paisagismo",
@@ -144,7 +144,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -154,11 +154,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 93
+      "n": 92
     },
     {
       "label": "SketchUp",
-      "n": 38
+      "n": 37
     },
     {
       "label": "ArchiCAD",
