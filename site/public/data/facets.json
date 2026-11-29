@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 355
+      "n": 356
     },
     {
       "label": "Urbanista",
@@ -10,7 +10,7 @@
     },
     {
       "label": "Projetista",
-      "n": 470
+      "n": 472
     },
     {
       "label": "Cadista",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Paisagismo",
-      "n": 9
+      "n": 10
     },
     {
       "label": "Planejamento urbano",
@@ -144,7 +144,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -166,11 +166,11 @@
     },
     {
       "label": "Revit",
-      "n": 46
+      "n": 47
     },
     {
       "label": "BIM",
-      "n": 89
+      "n": 90
     }
   ]
 }
