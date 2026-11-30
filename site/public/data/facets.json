@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 355
+      "n": 349
     },
     {
       "label": "Urbanista",
@@ -10,7 +10,7 @@
     },
     {
       "label": "Projetista",
-      "n": 467
+      "n": 474
     },
     {
       "label": "Cadista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 126
+      "n": 127
     },
     {
       "label": "Designer de Interiores",
@@ -38,11 +38,11 @@
     },
     {
       "label": "Analista",
-      "n": 97
+      "n": 96
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 111
+      "n": 109
     },
     {
       "label": "Estagiário",
@@ -50,11 +50,11 @@
     },
     {
       "label": "Técnico em Edificações",
-      "n": 91
+      "n": 92
     },
     {
       "label": "Orçamentista",
-      "n": 28
+      "n": 29
     },
     {
       "label": "Consultor / Especialista",
@@ -68,11 +68,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 19
+      "n": 17
     },
     {
       "label": "Projeto executivo",
-      "n": 31
+      "n": 30
     },
     {
       "label": "Projeto legal / aprovação",
@@ -80,7 +80,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 10
+      "n": 9
     },
     {
       "label": "Licenciamento",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 26
+      "n": 25
     },
     {
       "label": "Levantamento / as built",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Interiores",
-      "n": 103
+      "n": 102
     },
     {
       "label": "Paisagismo",
@@ -154,7 +154,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 92
+      "n": 93
     },
     {
       "label": "SketchUp",
@@ -166,7 +166,7 @@
     },
     {
       "label": "Revit",
-      "n": 46
+      "n": 45
     },
     {
       "label": "BIM",
