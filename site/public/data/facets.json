@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 345
+      "n": 352
     },
     {
       "label": "Urbanista",
@@ -10,15 +10,15 @@
     },
     {
       "label": "Projetista",
-      "n": 481
+      "n": 476
     },
     {
       "label": "Cadista",
-      "n": 77
+      "n": 78
     },
     {
       "label": "Desenhista",
-      "n": 131
+      "n": 132
     },
     {
       "label": "Designer de Interiores",
@@ -42,15 +42,15 @@
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 111
+      "n": 108
     },
     {
       "label": "Estagiário",
-      "n": 247
+      "n": 248
     },
     {
       "label": "Técnico em Edificações",
-      "n": 88
+      "n": 90
     },
     {
       "label": "Orçamentista",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 38
+      "n": 42
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 25
+      "n": 23
     },
     {
       "label": "Levantamento / as built",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 28
+      "n": 29
     },
     {
       "label": "Orçamento / quantitativos",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Interiores",
-      "n": 99
+      "n": 102
     },
     {
       "label": "Paisagismo",
@@ -136,7 +136,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 4
+      "n": 5
     },
     {
       "label": "Loteamento / parcelamento",
@@ -144,7 +144,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -154,11 +154,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 92
+      "n": 90
     },
     {
       "label": "SketchUp",
-      "n": 35
+      "n": 34
     },
     {
       "label": "ArchiCAD",
@@ -166,11 +166,11 @@
     },
     {
       "label": "Revit",
-      "n": 45
+      "n": 46
     },
     {
       "label": "BIM",
-      "n": 92
+      "n": 94
     }
   ]
 }
