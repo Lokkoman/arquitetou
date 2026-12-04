@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 352
+      "n": 355
     },
     {
       "label": "Urbanista",
@@ -10,11 +10,11 @@
     },
     {
       "label": "Projetista",
-      "n": 476
+      "n": 478
     },
     {
       "label": "Cadista",
-      "n": 78
+      "n": 79
     },
     {
       "label": "Desenhista",
@@ -38,15 +38,15 @@
     },
     {
       "label": "Analista",
-      "n": 90
+      "n": 92
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 108
+      "n": 111
     },
     {
       "label": "Estagiário",
-      "n": 248
+      "n": 250
     },
     {
       "label": "Técnico em Edificações",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 42
+      "n": 39
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -72,7 +72,7 @@
     },
     {
       "label": "Projeto executivo",
-      "n": 28
+      "n": 29
     },
     {
       "label": "Projeto legal / aprovação",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 23
+      "n": 22
     },
     {
       "label": "Levantamento / as built",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Interiores",
@@ -136,7 +136,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 5
+      "n": 4
     },
     {
       "label": "Loteamento / parcelamento",
@@ -154,11 +154,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 90
+      "n": 89
     },
     {
       "label": "SketchUp",
-      "n": 34
+      "n": 33
     },
     {
       "label": "ArchiCAD",
@@ -166,11 +166,11 @@
     },
     {
       "label": "Revit",
-      "n": 46
+      "n": 45
     },
     {
       "label": "BIM",
-      "n": 94
+      "n": 93
     }
   ]
 }
