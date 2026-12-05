@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 352
+      "n": 351
     },
     {
       "label": "Urbanista",
@@ -10,7 +10,7 @@
     },
     {
       "label": "Projetista",
-      "n": 489
+      "n": 483
     },
     {
       "label": "Cadista",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 91
+      "n": 92
     },
     {
       "label": "Assistente / Auxiliar",
@@ -50,15 +50,15 @@
     },
     {
       "label": "Técnico em Edificações",
-      "n": 91
+      "n": 92
     },
     {
       "label": "Orçamentista",
-      "n": 30
+      "n": 31
     },
     {
       "label": "Consultor / Especialista",
-      "n": 38
+      "n": 36
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -84,7 +84,7 @@
     },
     {
       "label": "Licenciamento",
-      "n": 5
+      "n": 4
     },
     {
       "label": "Habite-se / alvará / AVCB",
