@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 339
+      "n": 340
     },
     {
       "label": "Urbanista",
@@ -10,7 +10,7 @@
     },
     {
       "label": "Projetista",
-      "n": 481
+      "n": 488
     },
     {
       "label": "Cadista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 136
+      "n": 137
     },
     {
       "label": "Designer de Interiores",
@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 249
+      "n": 250
     },
     {
       "label": "Técnico em Edificações",
@@ -154,7 +154,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 86
+      "n": 87
     },
     {
       "label": "SketchUp",
