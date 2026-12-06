@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 340
+      "n": 338
     },
     {
       "label": "Urbanista",
@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 248
+      "n": 247
     },
     {
       "label": "Técnico em Edificações",
@@ -88,11 +88,11 @@
     },
     {
       "label": "Habite-se / alvará / AVCB",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Compatibilização",
-      "n": 21
+      "n": 18
     },
     {
       "label": "Levantamento / as built",
@@ -140,11 +140,11 @@
     },
     {
       "label": "Loteamento / parcelamento",
-      "n": 2
+      "n": 3
     },
     {
       "label": "HIS / habitação social",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -154,7 +154,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 86
+      "n": 85
     },
     {
       "label": "SketchUp",
@@ -166,11 +166,11 @@
     },
     {
       "label": "Revit",
-      "n": 43
+      "n": 42
     },
     {
       "label": "BIM",
-      "n": 94
+      "n": 93
     }
   ]
 }

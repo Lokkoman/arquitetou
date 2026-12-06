@@ -12,13 +12,6 @@
 {"ts":"2026-08-28T04:57:12.486Z","sourceId":"linkedin-api","jobsFound":18,"errorCount":0,"queriesRun":null,"durationMs":null,"verdict":"ok"}
 {"ts":"2026-08-28T05:16:56.979Z","sourceId":"linkedin-api","jobsFound":18,"errorCount":0,"queriesRun":null,"durationMs":null,"verdict":"ok"}
 {"ts":"2026-08-28T05:52:36.073Z","sourceId":"linkedin-api","jobsFound":18,"errorCount":0,"queriesRun":null,"durationMs":null,"verdict":"ok"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"infojobs","jobsFound":96,"errorCount":0,"queriesRun":125,"durationMs":102413,"verdict":"ok"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"linkedin","jobsFound":71,"errorCount":0,"queriesRun":524,"durationMs":527448,"verdict":"ok"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"gupy-portal","jobsFound":5,"errorCount":0,"queriesRun":252,"durationMs":22318,"verdict":"ok"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"vagas-com","jobsFound":1,"errorCount":0,"queriesRun":32,"durationMs":23961,"verdict":"ok"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"bne","jobsFound":46,"errorCount":20,"queriesRun":54,"durationMs":16314,"verdict":"degraded"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"catho","jobsFound":501,"errorCount":0,"queriesRun":500,"durationMs":294177,"verdict":"ok"}
-{"ts":"2026-11-18T01:42:41.520Z","sourceId":"empregos","jobsFound":30,"errorCount":0,"queriesRun":52,"durationMs":151765,"verdict":"ok"}
 {"ts":"2026-11-18T18:46:31.508Z","sourceId":"infojobs","jobsFound":96,"errorCount":0,"queriesRun":125,"durationMs":90087,"verdict":"ok"}
 {"ts":"2026-11-18T18:46:31.508Z","sourceId":"linkedin","jobsFound":78,"errorCount":98,"queriesRun":218,"durationMs":212403,"verdict":"degraded"}
 {"ts":"2026-11-18T18:46:31.508Z","sourceId":"gupy-portal","jobsFound":5,"errorCount":0,"queriesRun":252,"durationMs":22318,"verdict":"ok"}
@@ -292,3 +285,10 @@
 {"ts":"2026-12-06T08:43:37.224Z","sourceId":"bne","jobsFound":8,"errorCount":19,"queriesRun":54,"durationMs":8574,"verdict":"degraded"}
 {"ts":"2026-12-06T08:43:37.224Z","sourceId":"catho","jobsFound":462,"errorCount":0,"queriesRun":536,"durationMs":285647,"verdict":"ok"}
 {"ts":"2026-12-06T08:43:37.224Z","sourceId":"empregos","jobsFound":26,"errorCount":0,"queriesRun":52,"durationMs":159396,"verdict":"ok"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"infojobs","jobsFound":96,"errorCount":0,"queriesRun":125,"durationMs":97525,"verdict":"ok"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"linkedin","jobsFound":62,"errorCount":95,"queriesRun":210,"durationMs":196312,"verdict":"degraded"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"gupy-portal","jobsFound":5,"errorCount":0,"queriesRun":252,"durationMs":22318,"verdict":"ok"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"vagas-com","jobsFound":1,"errorCount":0,"queriesRun":32,"durationMs":23961,"verdict":"ok"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"bne","jobsFound":8,"errorCount":19,"queriesRun":54,"durationMs":8574,"verdict":"degraded"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"catho","jobsFound":462,"errorCount":0,"queriesRun":536,"durationMs":316610,"verdict":"ok"}
+{"ts":"2026-12-06T18:44:54.008Z","sourceId":"empregos","jobsFound":26,"errorCount":0,"queriesRun":52,"durationMs":144213,"verdict":"ok"}
