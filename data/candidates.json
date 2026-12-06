@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:05:51.060Z",
+  "generatedAt": "2026-12-06T16:08:11.811Z",
   "note": "Gemini falhou: Gemini HTTP 429: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. ",
   "candidates": [
     {
