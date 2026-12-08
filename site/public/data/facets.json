@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 336
+      "n": 337
     },
     {
       "label": "Projetista",
@@ -14,11 +14,11 @@
     },
     {
       "label": "Desenhista",
-      "n": 136
+      "n": 137
     },
     {
       "label": "Designer de Interiores",
-      "n": 40
+      "n": 27
     },
     {
       "label": "Modelador BIM",
@@ -34,7 +34,7 @@
     },
     {
       "label": "Analista",
-      "n": 93
+      "n": 92
     },
     {
       "label": "Assistente / Auxiliar",
@@ -42,7 +42,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 246
+      "n": 244
     },
     {
       "label": "Técnico em Edificações",
@@ -120,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 11
+      "n": 10
     },
     {
       "label": "Interiores",
-      "n": 101
+      "n": 97
     },
     {
       "label": "Paisagismo",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 89
+      "n": 85
     },
     {
       "label": "SketchUp",
-      "n": 33
+      "n": 26
     },
     {
       "label": "ArchiCAD",
@@ -162,7 +162,7 @@
     },
     {
       "label": "Revit",
-      "n": 44
+      "n": 42
     },
     {
       "label": "BIM",
