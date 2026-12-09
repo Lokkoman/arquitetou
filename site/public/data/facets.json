@@ -2,11 +2,15 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 337
+      "n": 341
+    },
+    {
+      "label": "Urbanista",
+      "n": 6
     },
     {
       "label": "Projetista",
-      "n": 477
+      "n": 476
     },
     {
       "label": "Cadista",
@@ -14,11 +18,11 @@
     },
     {
       "label": "Desenhista",
-      "n": 135
+      "n": 136
     },
     {
       "label": "Designer de Interiores",
-      "n": 27
+      "n": 28
     },
     {
       "label": "Paisagista",
@@ -38,31 +42,31 @@
     },
     {
       "label": "Analista",
-      "n": 93
+      "n": 91
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 108
+      "n": 107
     },
     {
       "label": "Estagiário",
-      "n": 243
+      "n": 242
     },
     {
       "label": "Técnico em Edificações",
-      "n": 93
+      "n": 94
     },
     {
       "label": "Orçamentista",
-      "n": 31
+      "n": 30
     },
     {
       "label": "Consultor / Especialista",
-      "n": 37
+      "n": 38
     },
     {
       "label": "Fiscal / Mestre de Obras",
-      "n": 3
+      "n": 2
     }
   ],
   "scope": [
@@ -72,7 +76,7 @@
     },
     {
       "label": "Projeto executivo",
-      "n": 30
+      "n": 28
     },
     {
       "label": "Projeto legal / aprovação",
@@ -100,7 +104,7 @@
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Orçamento / quantitativos",
@@ -140,7 +144,7 @@
     },
     {
       "label": "Loteamento / parcelamento",
-      "n": 2
+      "n": 3
     },
     {
       "label": "HIS / habitação social",
@@ -154,11 +158,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 86
+      "n": 85
     },
     {
       "label": "SketchUp",
-      "n": 26
+      "n": 25
     },
     {
       "label": "ArchiCAD",
@@ -166,7 +170,7 @@
     },
     {
       "label": "Revit",
-      "n": 42
+      "n": 43
     },
     {
       "label": "BIM",
