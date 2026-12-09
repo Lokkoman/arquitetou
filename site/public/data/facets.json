@@ -6,7 +6,7 @@
     },
     {
       "label": "Projetista",
-      "n": 485
+      "n": 477
     },
     {
       "label": "Cadista",
@@ -14,11 +14,15 @@
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 135
     },
     {
       "label": "Designer de Interiores",
       "n": 27
+    },
+    {
+      "label": "Paisagista",
+      "n": 1
     },
     {
       "label": "Modelador BIM",
@@ -34,19 +38,19 @@
     },
     {
       "label": "Analista",
-      "n": 92
+      "n": 93
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 109
+      "n": 108
     },
     {
       "label": "Estagiário",
-      "n": 244
+      "n": 243
     },
     {
       "label": "Técnico em Edificações",
-      "n": 92
+      "n": 93
     },
     {
       "label": "Orçamentista",
@@ -64,11 +68,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Projeto executivo",
-      "n": 29
+      "n": 30
     },
     {
       "label": "Projeto legal / aprovação",
@@ -150,7 +154,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 85
+      "n": 86
     },
     {
       "label": "SketchUp",
