@@ -1,15 +1,13 @@
 {
   "sourceId": "empregos",
   "name": "Empregos.com.br",
-  "collectedAt": "2026-12-09T12:27:16.011Z",
-  "durationMs": 176531,
-  "queriesRun": 51,
+  "collectedAt": "2026-12-10T04:00:01.571Z",
+  "durationMs": 132067,
+  "queriesRun": 52,
   "ok": true,
   "aborted": false,
-  "errorCount": 1,
-  "errors": [
-    "aqua-hqe/p1: This operation was aborted"
-  ],
+  "errorCount": 0,
+  "errors": [],
   "jobs": [
     {
       "id": "efcead2b61951837",
@@ -24,11 +22,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "arquitetura",
-      "postedAt": "2026-10-20T12:24:21.340Z",
+      "postedAt": "2026-10-21T03:57:50.395Z",
       "url": "https://www.empregos.com.br/vaga/11928167/arquiteto-em-sao-paulo-sp",
       "description": "BM VAGAS em parceria com empresa consolidada no seu segmento seleciona ARQUITETO para cidade de São Paulo.Bairro: Jardim PaulistanoResponsabilidadesDesenvolver anteprojetos, projetos executivos e detalhamentos construtivos.Elaborar imagens, perspectivas e apresentações em 3D.Coordenar fornecedores, prestadores de serviço e ...",
       "descriptionSnippet": "BM VAGAS em parceria com empresa consolidada no seu segmento seleciona ARQUITETO para cidade de São Paulo.Bairro: Jardim PaulistanoResponsabilidadesDesenvolver anteprojetos, projetos executivos e detalhamentos construtivos.Elaborar imagens,…",
-      "collectedAt": "2026-12-09T12:27:15.998Z"
+      "collectedAt": "2026-12-10T04:00:01.553Z"
     },
     {
       "id": "c5bd23d2f46f2104",
@@ -43,11 +41,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "arquitetura",
-      "postedAt": "2026-12-08T12:24:21.345Z",
+      "postedAt": "2026-12-09T03:57:50.401Z",
       "url": "https://www.empregos.com.br/vaga/12078999/vendedora-arquiteta-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:15.998Z"
+      "collectedAt": "2026-12-10T04:00:01.553Z"
     },
     {
       "id": "622fbef9f2df9d26",
@@ -62,11 +60,11 @@
       "seniority": "senior",
       "workplaceType": null,
       "matchedKeyword": "arquitetura",
-      "postedAt": "2026-12-07T12:24:21.346Z",
+      "postedAt": "2026-12-08T03:57:50.402Z",
       "url": "https://www.empregos.com.br/vaga/12078341/arquiteto-senior-de-aprovacoes-e-legalizacoes-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:15.998Z"
+      "collectedAt": "2026-12-10T04:00:01.553Z"
     },
     {
       "id": "7bbc0eddfd7e5625",
@@ -81,11 +79,11 @@
       "seniority": "estagio",
       "workplaceType": "remote",
       "matchedKeyword": "arquitetura",
-      "postedAt": "2026-12-04T12:24:24.160Z",
+      "postedAt": "2026-12-05T03:57:53.042Z",
       "url": "https://www.empregos.com.br/vaga/12069267/estagio-em-arquitetura-em-curitiba-pr",
       "description": "...s antigos em PDF para Autocad. Elaboracao de projetos arquitetônicos, estrutura, elétrica, ar-condicionado, hidrossanitário e cálculo elétrico. Trabalho remoto-empresa localizada na Florida, EUA. Requisitos:Graduação em Arquitetura (a partir do 3 semestre). Possuir:Notebook, Smartphone e internet com estabilidade Inglês e/ou espanhol (nível intermediário)-sujeito à breve conversa nos idiomas. Conhecimento em Excel-intermediário. Conhecimento com leitura e elaboração de projetos de arquitetura. Dominio em autocad/revit será um diferencial. #LI-Remote.",
       "descriptionSnippet": "...s antigos em PDF para Autocad. Elaboracao de projetos arquitetônicos, estrutura, elétrica, ar-condicionado, hidrossanitário e cálculo elétrico. Trabalho remoto-empresa localizada na Florida, EUA. Requisitos:Graduação em Arquitetura (a pa…",
-      "collectedAt": "2026-12-09T12:27:15.999Z"
+      "collectedAt": "2026-12-10T04:00:01.554Z"
     },
     {
       "id": "a9b699977e07108c",
@@ -100,11 +98,11 @@
       "seniority": "estagio",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-10-22T12:24:26.742Z",
+      "postedAt": "2026-10-23T03:57:55.500Z",
       "url": "https://www.empregos.com.br/vaga/11941349/estagio-em-arquitetura-e-urbanismo-causp-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:15.999Z"
+      "collectedAt": "2026-12-10T04:00:01.555Z"
     },
     {
       "id": "cf0918df14a175fa",
@@ -119,11 +117,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-04T12:24:29.369Z",
+      "postedAt": "2026-11-05T03:57:58.112Z",
       "url": "https://www.empregos.com.br/vaga/11986085/estudantes-de-arquitetura-e-urbanismo-em-sao-paulo-sp",
       "description": "...e pastas e documentos da área de Orçamentos; Digitalização, organização e arquivamento de documentos. Requisitos: Estar cursando: a partir do 2 ano de Arquitetura e Urbanismo; a partir do 3 ano de Engenharia Civil; ou último ano de Tecnologia em Edificações. Desejável experiência mínima de 6 meses na área da ...",
       "descriptionSnippet": "...e pastas e documentos da área de Orçamentos; Digitalização, organização e arquivamento de documentos. Requisitos: Estar cursando: a partir do 2 ano de Arquitetura e Urbanismo; a partir do 3 ano de Engenharia Civil; ou último ano de Tecno…",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.555Z"
     },
     {
       "id": "1dd5594fff858cb5",
@@ -138,11 +136,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-04T12:24:29.370Z",
+      "postedAt": "2026-11-05T03:57:58.113Z",
       "url": "https://www.empregos.com.br/vaga/11986040/assist-de-arquitetura-e-urbanismo-proj-executivo-em-sao-paulo-sp",
       "description": "...r do departamento na elaboração dos detalhes técnicos determinados pelo Diretor de Obras. O que você precisa ter e saber: Superior completo em Arquitetura e Urbanismo. Experiência com projeto executivo. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque Ibirapuera e Monumento às ...",
       "descriptionSnippet": "...r do departamento na elaboração dos detalhes técnicos determinados pelo Diretor de Obras. O que você precisa ter e saber: Superior completo em Arquitetura e Urbanismo. Experiência com projeto executivo. Local de trabalho Região central d…",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "84fe0bf5bcc25a18",
@@ -157,11 +155,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-04T12:24:29.370Z",
+      "postedAt": "2026-11-05T03:57:58.113Z",
       "url": "https://www.empregos.com.br/vaga/11986083/estudante-de-arquitetura-e-urbanismo-ou-engenharia-civil-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "f56d474f76d92fec",
@@ -176,11 +174,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-04T12:24:29.370Z",
+      "postedAt": "2026-11-05T03:57:58.113Z",
       "url": "https://www.empregos.com.br/vaga/11986082/estudante-de-arquitetura-e-urbanismo-em-sao-paulo-sp",
       "description": "O que você precisa ter e saber: Cursando Arquitetura e Urbanismo. Bom conhecimento em Autocad. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque, Monumento às Bandeiras e ...",
       "descriptionSnippet": "O que você precisa ter e saber: Cursando Arquitetura e Urbanismo. Bom conhecimento em Autocad. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque, Monumento às Bandeiras e ...",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "c2890de11e0d08b6",
@@ -195,11 +193,11 @@
       "seniority": "estagio",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-04T12:24:29.371Z",
+      "postedAt": "2026-11-05T03:57:58.114Z",
       "url": "https://www.empregos.com.br/vaga/11986081/estagio-em-arquitetura-e-urbanismo-em-sao-paulo-sp",
       "description": "O que você precisa ter e saber: Cursando Arquitetura e Urbanismo. Bom conhecimento em Autocad. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque, Monumento às Bandeiras e ...",
       "descriptionSnippet": "O que você precisa ter e saber: Cursando Arquitetura e Urbanismo. Bom conhecimento em Autocad. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque, Monumento às Bandeiras e ...",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "767e013481b30386",
@@ -214,11 +212,11 @@
       "seniority": "estagio",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-10-14T12:24:29.371Z",
+      "postedAt": "2026-10-15T03:57:58.114Z",
       "url": "https://www.empregos.com.br/vaga/11905219/estagio-em-arquitetura-e-urbanismo-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "ae72fe9b45c8c8bd",
@@ -233,11 +231,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-05T12:24:29.371Z",
+      "postedAt": "2026-11-06T03:57:58.115Z",
       "url": "https://www.empregos.com.br/vaga/11988297/assistente-de-arquitetura-e-urbanismo-em-sao-paulo-sp",
       "description": "...r do departamento na elaboração dos detalhes técnicos determinados pelo Diretor de Obras. O que você precisa ter e saber: Superior completo em Arquitetura e Urbanismo. Experiência com projeto executivo. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque Ibirapuera e Monumento às ...",
       "descriptionSnippet": "...r do departamento na elaboração dos detalhes técnicos determinados pelo Diretor de Obras. O que você precisa ter e saber: Superior completo em Arquitetura e Urbanismo. Experiência com projeto executivo. Local de trabalho Região central d…",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "b93b0eb4049681dc",
@@ -252,11 +250,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "urbanismo",
-      "postedAt": "2026-11-04T12:24:29.372Z",
+      "postedAt": "2026-11-05T03:57:58.115Z",
       "url": "https://www.empregos.com.br/vaga/11986052/aux-de-planejamento-de-obras-estudante-de-engenharia-ou-arquitetura-e-urbanismo-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.000Z"
+      "collectedAt": "2026-12-10T04:00:01.556Z"
     },
     {
       "id": "426273a4a479a9dd",
@@ -271,11 +269,11 @@
       "seniority": "coordenacao",
       "workplaceType": null,
       "matchedKeyword": "a revisar",
-      "postedAt": "2026-12-08T12:24:42.635Z",
+      "postedAt": "2026-12-09T03:58:05.927Z",
       "url": "https://www.empregos.com.br/vaga/12082628/gerente-comercial-de-imoveis-em-barueri-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.001Z"
+      "collectedAt": "2026-12-10T04:00:01.557Z"
     },
     {
       "id": "835ccf1c09d8d4c5",
@@ -290,11 +288,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "licenciamento",
-      "postedAt": "2026-11-26T12:24:51.800Z",
+      "postedAt": "2026-11-27T03:58:13.648Z",
       "url": "https://www.empregos.com.br/vaga/12051518/analista-de-licenciamento-121657-em-sao-paulo-sp",
       "description": "...a a Pessoas com Deficiência (PCD). Valorizamos a diversidade e incentivamos a candidatura de profissionais de todos os perfis.Regularizações cadastrais e imobiliárias de estabelecimentos;Processos de licenciamento e regularização de empresas e estabelecimentos;Alvarás de Funcionamento e demais licenças municipais, baixo, médio e alto risco;Processos e licenças perante Vigilância Sanitária, médio e alto risco;Processos junto ao Corpo de Bombeiros, incluindo regularizações, licenças e acompanhamento das exigências;Análise e acompanhamento de projetos e documentos técnicos necessários aos processos de licenciamento;Elaboração, análise e validação de documentação técnica;Conhecimento e acompanhamento de documentos como RIT, PPCI, EIV e demais estudos, projetos, laudos, memoriais e documentos técnicos aplicáveis a cada processo;Interpretação de legislação municipal, estadual e normas técnicas aplicáveis ao licenciamento;Análise de exigências e notificações emitidas pelos órgãos competentes;Acompanhamento de processos administrativos perante Prefeituras, Vigilâncias Sanitárias, Corpos de Bombeiros e demais órgãos reguladores;Levantamento e conferência de documentos necessários para cada tipo de regularização;Controle de protocolos, prazos, SLAs, pendências e renovações de licenças;Atuação com processos de regularização e atualização de estabelecimentos já existentes, além de novas implantações.No ManpowerGroup, a sua carreira tem um novo rumo! Se você está em busca de crescimento, desafios e um ambiente que valoriza o seu potencial, venha fazer parte do nosso time. Aqui, cada talento é reconhecido e valorizado.Candidate-se agora e transforme seu futuro com a gente!Requisitos e qualificaçõesEnsino superior completo ou cursando em Engenharia ou Arquitetura, preferencialmente nos últimos anos da graduação, em razão da natureza técnica das atividades e dos documentos envolvidos nos processos.Requisitos:É importante que o profissional tenha vivência prática, preferencialmente em âmbito nacional, com:Buscamos um profissional multidisciplinar, com visão ampla dos processos de regularização e licenciamento e conhecimento técnico das principais licenças-base, especialmente:ALF (Alvará de Funcionamento) | VISA (Vigilância Sanitária) | Corpo de BombeirosÉ importante que tenha capacidade para atuar ...",
       "descriptionSnippet": "...a a Pessoas com Deficiência (PCD). Valorizamos a diversidade e incentivamos a candidatura de profissionais de todos os perfis.Regularizações cadastrais e imobiliárias de estabelecimentos;Processos de licenciamento e regularização de empr…",
-      "collectedAt": "2026-12-09T12:27:16.001Z"
+      "collectedAt": "2026-12-10T04:00:01.558Z"
     },
     {
       "id": "8f275ee87bfbf222",
@@ -309,11 +307,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "legalização",
-      "postedAt": "2026-11-24T12:24:51.801Z",
+      "postedAt": "2026-11-25T03:58:13.648Z",
       "url": "https://www.empregos.com.br/vaga/12047981/analista-de-legalizacao-imobiliaria-e-licenciamento-avcb-em-sao-paulo-sp",
       "description": "Cargo: Analista de Legalização Imobiliária e Licenciamento (AVCB) Área de trabalho: Facilities/Manutenção Tipo: Efetivo Vaga para PCD: Sim Responsabilidades e atribuições 1. Regularização e licenças Controlar o calendário de AVCBs, licenças ambientais, certificados e taxas de cada unidade. Acionar a filial antes do vencimento, revisar o histórico e confirmar se houve mudança no imóvel ou no layout. Levantar as pendências e combinar com os responsáveis locais as ações, os documentos e os prazos de entrega. Conferir projetos, ARTs, laudos e comprovantes antes do envio. Anexar a documentação, protocolar os pedidos e solicitar vistorias diretamente nos portais dos Corpos de Bombeiros. Acompanhar as exigências até a emissão da licença, disponibilizar o documento para a filial e registrar o próximo vencimento. 2. Segurança contra incêndio e acompanhamento das filiais Manter o projeto aprovado disponível na unidade e alinhar com a equipe local os pontos que precisam ser conferidos. Realizar auditorias com as filiais para comparar o layout, os equipamentos e as instalações com o projeto aprovado. Controlar o calendário de recargas de extintores, testes de mangueiras, treinamentos de brigada e demais manutenções previstas. Conferir as solicitações de serviço com base nos vencimentos, nas quantidades, no histórico e nos preços homologados. Acompanhar com a filial os resultados dos testes de funcionamento. Quando houver falha ou divergência, registrar a correção necessária, combinar responsável e prazo e conferir a evidência da execução. Cobrar os retornos e sinalizar à gestão situações de risco, atrasos ou pendências que precisem de decisão. 3. Apoio a obras e reformas Validação técnica do escopo de reformas propostos. Verificar com Obras se a intervenção altera o projeto de incêndio ou exige atualização de alguma licença. Apoiar a avaliação de imóveis e as aprovações para abertura de lojas, incluindo demandas de fachadas e taxa de publicidade. Acompanhar os prazos, as pendências e as entregas das consultorias de CNO das obras. 4. Contratação de prestadores e consultorias Identificar os serviços que precisam de apoio externo e preparar o escopo para cotação. Comparar propostas e apresentar a recomendação técnica, com custos e prazos, para aprovação. Apoiar a contratação e a elaboração dos contratos, detalhando serviços, prazos e entregas. Acompanhar a execução com o prestador e a filial e conferir os documentos entregues. Requisitos: Experiência com calendário de renovações de múltiplas unidades, leitura de projetos e condução de processos de AVCB no Via Fácil Bombeiros de São Paulo e nos portais dos Corpos de Bombeiros de outros estados. Vivência em redes de varejo ou atacado é um diferencial.",
       "descriptionSnippet": "Cargo: Analista de Legalização Imobiliária e Licenciamento (AVCB) Área de trabalho: Facilities/Manutenção Tipo: Efetivo Vaga para PCD: Sim Responsabilidades e atribuições 1. Regularização e licenças Controlar o calendário de AVCBs, licenças…",
-      "collectedAt": "2026-12-09T12:27:16.002Z"
+      "collectedAt": "2026-12-10T04:00:01.558Z"
     },
     {
       "id": "515d9f9667a964e6",
@@ -328,11 +326,11 @@
       "seniority": "junior",
       "workplaceType": null,
       "matchedKeyword": "obra / acompanhamento",
-      "postedAt": "2026-10-16T12:25:01.806Z",
+      "postedAt": "2026-10-17T03:58:21.457Z",
       "url": "https://www.empregos.com.br/vaga/11920569/arquiteto-de-obras-e-implantacao-junior-em-sao-paulo-sp",
       "description": "...s básicos aos projetos. Realizar conferências de projetos e sinalizar possíveis incompatibilidades. Elaborar planilhas, apresentações e materiais técnicos. Organizar arquivos, documentos, pendências e revisões de projeto. Apoiar demandas de obra, stand de vendas, decorado e demais atividades da área. Superior em Arquitetura AutoCAD avançado. SketchUp intermediário/avançado. Pacote Office, especialmente Excel. desejável conhecimento em ferramentas de apresentação e edição gráfica (PowerPoint/Canva). Noções de desenvolvimento de produto imobiliário residencial, preferencialmente padrão econômico. Estudos de massa, implantação, tipologias e análise de potencial construtivo. Legislação urbanística aplicável aos empreendimentos. Leitura e interpretação de projetos legais, executivos e detalhamentos. Conhecimento de NBR 9050, NBR 15575 e demais normas aplicáveis. Conferência de áreas, quadros de unidades e parâmetros básicos de projeto. Salário:R$ 4. 500,00 Benefícios:Assistência Médica/Medicina em grupo, Vale Transporte Regime de contratação:Prestador de serviços (PJ) Horário:SEGUNDA À QUINTA – 8 ÀS 18. SEXTA – ...",
       "descriptionSnippet": "...s básicos aos projetos. Realizar conferências de projetos e sinalizar possíveis incompatibilidades. Elaborar planilhas, apresentações e materiais técnicos. Organizar arquivos, documentos, pendências e revisões de projeto. Apoiar demandas…",
-      "collectedAt": "2026-12-09T12:27:16.004Z"
+      "collectedAt": "2026-12-10T04:00:01.562Z"
     },
     {
       "id": "9fa46c3f918b8bcd",
@@ -347,11 +345,11 @@
       "seniority": "estagio",
       "workplaceType": null,
       "matchedKeyword": "arquitetura",
-      "postedAt": "2026-12-09T12:25:41.734Z",
+      "postedAt": "2026-12-10T03:58:56.123Z",
       "url": "https://www.empregos.com.br/vaga/12085613/estagio-em-engenharia-civil-arquitetura-tecnico-em-edificacoes-ou-construcao-civil-naest-consultora-e-engenharia-ltda-em-sao-paulo-sp",
       "description": "...o ensino superior a partir do 3 semestre de Engenharia Civil, Arquitetura, Ou cursar a partir do 2 semestre do curso Técnico em Edificações ou Construção civil; Conhecimento no Pacote Office intermediário; Conhecimento em Revit e familiaridade com MS Project será um diferencial; Possuir senso de organização, boa comunicação e ...",
       "descriptionSnippet": "...o ensino superior a partir do 3 semestre de Engenharia Civil, Arquitetura, Ou cursar a partir do 2 semestre do curso Técnico em Edificações ou Construção civil; Conhecimento no Pacote Office intermediário; Conhecimento em Revit e familia…",
-      "collectedAt": "2026-12-09T12:27:16.006Z"
+      "collectedAt": "2026-12-10T04:00:01.565Z"
     },
     {
       "id": "b51c1341ce7750fa",
@@ -366,11 +364,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "a revisar",
-      "postedAt": "2026-12-08T12:25:41.736Z",
+      "postedAt": "2026-12-09T03:58:56.126Z",
       "url": "https://www.empregos.com.br/vaga/12082497/carpinteiro-construcao-civil-100619-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.006Z"
+      "collectedAt": "2026-12-10T04:00:01.565Z"
     },
     {
       "id": "e11d3b81adacec42",
@@ -385,11 +383,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "a revisar",
-      "postedAt": "2026-12-08T12:25:41.737Z",
+      "postedAt": "2026-12-09T03:58:56.128Z",
       "url": "https://www.empregos.com.br/vaga/12081607/profissionais-da-construcao-civil-exclusiva-para-pcd-todos-os-estados-brasileiros-em-sao-paulo-sp",
       "description": "Desejável ter atuação anterior na Construção Civil.",
       "descriptionSnippet": "Desejável ter atuação anterior na Construção Civil.",
-      "collectedAt": "2026-12-09T12:27:16.006Z"
+      "collectedAt": "2026-12-10T04:00:01.565Z"
     },
     {
       "id": "1fa1d3673489f987",
@@ -404,11 +402,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "a revisar",
-      "postedAt": "2026-12-08T12:25:41.737Z",
+      "postedAt": "2026-12-09T03:58:56.128Z",
       "url": "https://www.empregos.com.br/vaga/12081602/engenheiro-custos-construcao-civil-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.006Z"
+      "collectedAt": "2026-12-10T04:00:01.565Z"
     },
     {
       "id": "93b0a149643faa17",
@@ -423,11 +421,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "a revisar",
-      "postedAt": "2026-12-08T12:25:41.738Z",
+      "postedAt": "2026-12-09T03:58:56.129Z",
       "url": "https://www.empregos.com.br/vaga/12081609/profissionais-operacionais-da-construcao-civil-todos-os-estados-brasileiros-em-sao-paulo-sp",
       "description": "Ter atuação anterior na Construção Civil.",
       "descriptionSnippet": "Ter atuação anterior na Construção Civil.",
-      "collectedAt": "2026-12-09T12:27:16.006Z"
+      "collectedAt": "2026-12-10T04:00:01.565Z"
     },
     {
       "id": "dab9a8b5b7e55114",
@@ -442,11 +440,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "a revisar",
-      "postedAt": "2026-12-07T12:25:41.738Z",
+      "postedAt": "2026-12-08T03:58:56.129Z",
       "url": "https://www.empregos.com.br/vaga/12080440/consultor-comercial-locacao-de-equipamentos-para-construcao-civil-sao-paulo-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.006Z"
+      "collectedAt": "2026-12-10T04:00:01.565Z"
     },
     {
       "id": "e80f2634ea4e0e09",
@@ -461,11 +459,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "paisagismo",
-      "postedAt": "2026-11-27T12:26:17.973Z",
+      "postedAt": "2026-11-28T03:59:13.253Z",
       "url": "https://www.empregos.com.br/vaga/12056901/ajudante-de-obra-volante-paisagismo-em-sao-paulo-sp",
       "description": "BM VAGAS em parceria com empresa consolidada no seu segmento seleciona AJUDANTE DE OBRA (VOLANTE) - PAISAGISMO para cidade de São Paulo.Bairro: ButantãResponsabilidadesExecutar atividades de apoio em obras de implantação de paisagismo, contribuindo para a preparação do terreno, plantio e organização dos materiais, garantindo a qualidade, segurança e o cumprimento dos prazos dos projetos, com disposição ...",
       "descriptionSnippet": "BM VAGAS em parceria com empresa consolidada no seu segmento seleciona AJUDANTE DE OBRA (VOLANTE) - PAISAGISMO para cidade de São Paulo.Bairro: ButantãResponsabilidadesExecutar atividades de apoio em obras de implantação de paisagismo, cont…",
-      "collectedAt": "2026-12-09T12:27:16.008Z"
+      "collectedAt": "2026-12-10T04:00:01.566Z"
     },
     {
       "id": "39ca52c84515c2e9",
@@ -480,11 +478,11 @@
       "seniority": "senior",
       "workplaceType": "hybrid",
       "matchedKeyword": "arquitetura",
-      "postedAt": "2026-11-03T12:26:21.247Z",
+      "postedAt": "2026-11-04T03:59:15.854Z",
       "url": "https://www.empregos.com.br/vaga/11984665/senior-solution-data-analytics-architect-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.008Z"
+      "collectedAt": "2026-12-10T04:00:01.567Z"
     },
     {
       "id": "5dece9f451184158",
@@ -499,11 +497,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "interiores",
-      "postedAt": "2026-11-04T12:26:24.043Z",
+      "postedAt": "2026-11-05T03:59:18.447Z",
       "url": "https://www.empregos.com.br/vaga/11986110/tecnico-em-design-de-interiores-em-sao-paulo-sp",
       "description": "No seu dia-a-dia você vai realizar Desenvolver os projetos conceitos, anteprojetos e projetos executivos de interiores, paisagismo e PDV; Acompanhar a execução da decoração e paisagismo das áreas comuns e PDV 'in loco', garantindo o melhor resultado técnico e estético; Realizar a gestão do desenvolvimento de todas as imagens (sejam internas ou com parceiros) acompanhando as etapas de interiores e paisagismo; Realizar a compra de adornos e montagem das áreas comuns, stand e apartamento decorado atendendo o custo aprovado pela diretoria e garantindo melhor resultado estético. O que você precisa ter e saber Arquitetura e Urbanismo completo Experiência com Interiores e PDV. Local de trabalho Região central de São Paulo. Estamos localizados próximo ao portão 9 do Parque Ibirapuera e Monumento às Bandeiras. O ...",
       "descriptionSnippet": "No seu dia-a-dia você vai realizar Desenvolver os projetos conceitos, anteprojetos e projetos executivos de interiores, paisagismo e PDV; Acompanhar a execução da decoração e paisagismo das áreas comuns e PDV 'in loco', garantindo o melhor…",
-      "collectedAt": "2026-12-09T12:27:16.008Z"
+      "collectedAt": "2026-12-10T04:00:01.567Z"
     },
     {
       "id": "3761945e771d22ef",
@@ -518,11 +516,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "projetista / cadista",
-      "postedAt": "2026-12-04T12:26:39.708Z",
+      "postedAt": "2026-12-05T03:59:31.193Z",
       "url": "https://www.empregos.com.br/vaga/12071217/vendedora-projetista-alphaville-sp-em-barueri-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.010Z"
+      "collectedAt": "2026-12-10T04:00:01.568Z"
     },
     {
       "id": "708f573c3dbcb70e",
@@ -537,11 +535,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "projetista / cadista",
-      "postedAt": "2026-12-04T12:26:39.709Z",
+      "postedAt": "2026-12-05T03:59:31.194Z",
       "url": "https://www.empregos.com.br/vaga/12071215/vendedora-projetista-moveis-planejados-em-barueri-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.010Z"
+      "collectedAt": "2026-12-10T04:00:01.568Z"
     },
     {
       "id": "575c2c7f9a6ab6f4",
@@ -556,11 +554,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "projetista / cadista",
-      "postedAt": "2026-12-04T12:26:39.709Z",
+      "postedAt": "2026-12-05T03:59:31.194Z",
       "url": "https://www.empregos.com.br/vaga/12071216/vendedora-projetista-moveis-planejados-barueri-em-sao-paulo-sp",
       "description": "",
       "descriptionSnippet": "",
-      "collectedAt": "2026-12-09T12:27:16.010Z"
+      "collectedAt": "2026-12-10T04:00:01.568Z"
     },
     {
       "id": "341078c6f1040951",
@@ -575,11 +573,11 @@
       "seniority": "nao_informado",
       "workplaceType": null,
       "matchedKeyword": "projetista / cadista",
-      "postedAt": "2026-12-01T12:26:51.755Z",
+      "postedAt": "2026-12-02T03:59:41.316Z",
       "url": "https://www.empregos.com.br/vaga/12063697/projetista-cad-em-sao-paulo-sp",
       "description": "...o técnica (edificações, eletrotécnica ou similar) ou graduação completa ou em andamento em Engenharia Civil, Elétrica, Mecânica ou Arquitetura e Urbanismo.Experiência como projetista, desenhista ou cadista, com projetos 2D em AutoCAD.Portfólio ou pranchas de projetos desenhados por você.Leitura e interpretação de projetos de arquitetura e engenharia predial.Noções de levantamento de ...",
       "descriptionSnippet": "...o técnica (edificações, eletrotécnica ou similar) ou graduação completa ou em andamento em Engenharia Civil, Elétrica, Mecânica ou Arquitetura e Urbanismo.Experiência como projetista, desenhista ou cadista, com projetos 2D em AutoCAD.Por…",
-      "collectedAt": "2026-12-09T12:27:16.010Z"
+      "collectedAt": "2026-12-10T04:00:01.569Z"
     },
     {
       "id": "3bc0fb30104c7d61",
@@ -594,11 +592,11 @@
       "seniority": "nao_informado",
       "workplaceType": "hybrid",
       "matchedKeyword": "projetista / cadista",
-      "postedAt": "2026-12-05T12:27:07.788Z",
+      "postedAt": "2026-12-06T03:59:54.151Z",
       "url": "https://www.empregos.com.br/vaga/12077180/desenhista-projetistasp-1009-em-carapicuiba-sp",
       "description": "Cargo: Desenhista Projetista Hvac com conhecimento em REVIT Tipo de contrato: PJ (Efetivo) Modalidade de trabalho: Híbrido Local de atuação: Residir na Zona Oeste de SP / Região de Osasco e Carapicuiba Segmento da empresa: Engenharia e climatização/Construção civil Jornada: Horário Comercial, atendimento Escritório – Carapicuiba (3x por semana presencial e 2x home office) Remuneração: PJ - A definir, compatível com mercado / informar pretensão Benefícios: VR de R$ 36,50 VT ou Auxílio combustível 13 salário Requisitos: Experiência com a especialidade comprovada na função Projeto de ar-condicionado em Auto Cad e Revit - obrigatório Experiência em projetos de expansão direta e indireta; Selecionamento e análise de Equipamentos; Dimensionamento de Dutos e VRF; Formação técnica ou superior ...",
       "descriptionSnippet": "Cargo: Desenhista Projetista Hvac com conhecimento em REVIT Tipo de contrato: PJ (Efetivo) Modalidade de trabalho: Híbrido Local de atuação: Residir na Zona Oeste de SP / Região de Osasco e Carapicuiba Segmento da empresa: Engenharia e clim…",
-      "collectedAt": "2026-12-09T12:27:16.011Z"
+      "collectedAt": "2026-12-10T04:00:01.570Z"
     }
   ],
   "verdict": "ok"

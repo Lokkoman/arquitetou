@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 341
+      "n": 342
     },
     {
       "label": "Urbanista",
@@ -10,7 +10,7 @@
     },
     {
       "label": "Projetista",
-      "n": 476
+      "n": 477
     },
     {
       "label": "Cadista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 136
+      "n": 137
     },
     {
       "label": "Designer de Interiores",
@@ -62,7 +62,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 38
+      "n": 39
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -76,7 +76,7 @@
     },
     {
       "label": "Projeto executivo",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Projeto legal / aprovação",
@@ -170,7 +170,7 @@
     },
     {
       "label": "Revit",
-      "n": 43
+      "n": 44
     },
     {
       "label": "BIM",
