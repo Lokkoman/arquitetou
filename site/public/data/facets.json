@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 342
+      "n": 349
     },
     {
       "label": "Urbanista",
@@ -10,7 +10,7 @@
     },
     {
       "label": "Projetista",
-      "n": 477
+      "n": 479
     },
     {
       "label": "Cadista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 139
     },
     {
       "label": "Designer de Interiores",
@@ -34,7 +34,7 @@
     },
     {
       "label": "Coordenador de Projetos",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Gerente de Projetos",
@@ -42,19 +42,19 @@
     },
     {
       "label": "Analista",
-      "n": 91
+      "n": 90
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 107
+      "n": 106
     },
     {
       "label": "Estagiário",
-      "n": 242
+      "n": 244
     },
     {
       "label": "Técnico em Edificações",
-      "n": 94
+      "n": 95
     },
     {
       "label": "Orçamentista",
@@ -62,7 +62,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 39
+      "n": 38
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -72,11 +72,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Projeto executivo",
-      "n": 27
+      "n": 26
     },
     {
       "label": "Projeto legal / aprovação",
@@ -96,7 +96,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 17
+      "n": 15
     },
     {
       "label": "Levantamento / as built",
@@ -104,7 +104,7 @@
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 27
+      "n": 25
     },
     {
       "label": "Orçamento / quantitativos",
@@ -120,7 +120,7 @@
     },
     {
       "label": "Restauro / retrofit",
-      "n": 4
+      "n": 6
     },
     {
       "label": "Sustentabilidade / LEED",
@@ -140,7 +140,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 4
+      "n": 6
     },
     {
       "label": "Loteamento / parcelamento",
@@ -148,7 +148,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 12
+      "n": 14
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -162,19 +162,19 @@
     },
     {
       "label": "SketchUp",
-      "n": 25
+      "n": 24
     },
     {
       "label": "ArchiCAD",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Revit",
-      "n": 44
+      "n": 43
     },
     {
       "label": "BIM",
-      "n": 93
+      "n": 88
     }
   ]
 }
