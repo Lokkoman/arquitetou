@@ -2,19 +2,19 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 343
+      "n": 337
     },
     {
       "label": "Urbanista",
-      "n": 6
+      "n": 1
     },
     {
       "label": "Projetista",
-      "n": 476
+      "n": 477
     },
     {
       "label": "Cadista",
-      "n": 80
+      "n": 81
     },
     {
       "label": "Desenhista",
@@ -42,7 +42,7 @@
     },
     {
       "label": "Analista",
-      "n": 88
+      "n": 86
     },
     {
       "label": "Assistente / Auxiliar",
@@ -50,7 +50,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 244
+      "n": 245
     },
     {
       "label": "Técnico em Edificações",
@@ -80,11 +80,11 @@
     },
     {
       "label": "Projeto legal / aprovação",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Legalização / regularização",
-      "n": 7
+      "n": 8
     },
     {
       "label": "Licenciamento",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Laudo / perícia / vistoria",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Avaliação de imóveis",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Interiores",
-      "n": 97
+      "n": 98
     },
     {
       "label": "Paisagismo",
@@ -158,7 +158,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 85
+      "n": 84
     },
     {
       "label": "SketchUp",
@@ -170,7 +170,7 @@
     },
     {
       "label": "Revit",
-      "n": 43
+      "n": 44
     },
     {
       "label": "BIM",
