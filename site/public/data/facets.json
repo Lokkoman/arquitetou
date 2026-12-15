@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 336
+      "n": 335
     },
     {
       "label": "Urbanista",
@@ -10,15 +10,15 @@
     },
     {
       "label": "Projetista",
-      "n": 480
+      "n": 475
     },
     {
       "label": "Cadista",
-      "n": 80
+      "n": 83
     },
     {
       "label": "Desenhista",
-      "n": 139
+      "n": 141
     },
     {
       "label": "Designer de Interiores",
@@ -42,7 +42,7 @@
     },
     {
       "label": "Analista",
-      "n": 85
+      "n": 84
     },
     {
       "label": "Assistente / Auxiliar",
@@ -50,19 +50,19 @@
     },
     {
       "label": "Estagiário",
-      "n": 242
+      "n": 240
     },
     {
       "label": "Técnico em Edificações",
-      "n": 92
+      "n": 91
     },
     {
       "label": "Orçamentista",
-      "n": 30
+      "n": 31
     },
     {
       "label": "Consultor / Especialista",
-      "n": 39
+      "n": 41
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -72,11 +72,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Projeto executivo",
-      "n": 25
+      "n": 23
     },
     {
       "label": "Projeto legal / aprovação",
@@ -92,11 +92,11 @@
     },
     {
       "label": "Habite-se / alvará / AVCB",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Compatibilização",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Levantamento / as built",
@@ -104,7 +104,7 @@
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 24
+      "n": 26
     },
     {
       "label": "Orçamento / quantitativos",
@@ -120,7 +120,7 @@
     },
     {
       "label": "Sustentabilidade / LEED",
-      "n": 4
+      "n": 3
     },
     {
       "label": "Maquete / renderização",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Interiores",
-      "n": 97
+      "n": 96
     },
     {
       "label": "Paisagismo",
@@ -140,11 +140,11 @@
     },
     {
       "label": "Loteamento / parcelamento",
-      "n": 3
+      "n": 2
     },
     {
       "label": "HIS / habitação social",
-      "n": 14
+      "n": 12
     },
     {
       "label": "Due diligence / georreferenciamento",
