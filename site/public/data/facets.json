@@ -2,15 +2,15 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 339
+      "n": 334
     },
     {
       "label": "Projetista",
-      "n": 485
+      "n": 476
     },
     {
       "label": "Cadista",
-      "n": 83
+      "n": 84
     },
     {
       "label": "Desenhista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Designer de Interiores",
-      "n": 39
+      "n": 28
     },
     {
       "label": "Paisagista",
@@ -42,15 +42,15 @@
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 107
+      "n": 108
     },
     {
       "label": "Estagiário",
-      "n": 238
+      "n": 235
     },
     {
       "label": "Técnico em Edificações",
-      "n": 89
+      "n": 88
     },
     {
       "label": "Orçamentista",
@@ -62,17 +62,17 @@
     },
     {
       "label": "Fiscal / Mestre de Obras",
-      "n": 2
+      "n": 1
     }
   ],
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Projeto executivo",
-      "n": 22
+      "n": 21
     },
     {
       "label": "Projeto legal / aprovação",
@@ -80,7 +80,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Licenciamento",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Restauro / retrofit",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Sustentabilidade / LEED",
@@ -120,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 11
+      "n": 8
     },
     {
       "label": "Interiores",
-      "n": 99
+      "n": 94
     },
     {
       "label": "Paisagismo",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Loteamento / parcelamento",
@@ -140,7 +140,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 13
+      "n": 11
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 83
+      "n": 78
     },
     {
       "label": "SketchUp",
-      "n": 30
+      "n": 22
     },
     {
       "label": "ArchiCAD",
@@ -162,7 +162,7 @@
     },
     {
       "label": "Revit",
-      "n": 45
+      "n": 43
     },
     {
       "label": "BIM",
