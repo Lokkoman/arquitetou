@@ -2,15 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 335
-    },
-    {
-      "label": "Urbanista",
-      "n": 1
+      "n": 339
     },
     {
       "label": "Projetista",
-      "n": 475
+      "n": 485
     },
     {
       "label": "Cadista",
@@ -18,11 +14,11 @@
     },
     {
       "label": "Desenhista",
-      "n": 141
+      "n": 140
     },
     {
       "label": "Designer de Interiores",
-      "n": 27
+      "n": 39
     },
     {
       "label": "Paisagista",
@@ -46,23 +42,23 @@
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 106
+      "n": 107
     },
     {
       "label": "Estagiário",
-      "n": 240
+      "n": 238
     },
     {
       "label": "Técnico em Edificações",
-      "n": 91
+      "n": 89
     },
     {
       "label": "Orçamentista",
-      "n": 31
+      "n": 32
     },
     {
       "label": "Consultor / Especialista",
-      "n": 41
+      "n": 38
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -72,11 +68,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Projeto executivo",
-      "n": 23
+      "n": 22
     },
     {
       "label": "Projeto legal / aprovação",
@@ -84,7 +80,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 8
+      "n": 9
     },
     {
       "label": "Licenciamento",
@@ -116,7 +112,7 @@
     },
     {
       "label": "Restauro / retrofit",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Sustentabilidade / LEED",
@@ -124,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 10
+      "n": 11
     },
     {
       "label": "Interiores",
-      "n": 96
+      "n": 99
     },
     {
       "label": "Paisagismo",
@@ -144,7 +140,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -154,23 +150,23 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 81
+      "n": 83
     },
     {
       "label": "SketchUp",
-      "n": 23
+      "n": 30
     },
     {
       "label": "ArchiCAD",
-      "n": 5
+      "n": 4
     },
     {
       "label": "Revit",
-      "n": 43
+      "n": 45
     },
     {
       "label": "BIM",
-      "n": 86
+      "n": 83
     }
   ]
 }
