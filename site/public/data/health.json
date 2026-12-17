@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T16:23:04.961Z",
+  "generatedAt": "2026-12-17T22:51:12.500Z",
   "ok": false,
   "alerts": [
-    "bne: DEGRADED — erro em 35% das consultas; 75% abaixo da mediana (8) — fonte de baixo volume, sem alerta",
-    "linkedin: DEGRADED — erro em 40% das consultas"
+    "bne: DEGRADED — erro em 46% das consultas",
+    "linkedin: DEGRADED — erro em 45% das consultas"
   ],
   "needsReprocess": [
     "bne",
@@ -13,41 +13,40 @@
     "bne": {
       "verdict": "degraded",
       "reasons": [
-        "erro em 35% das consultas",
-        "75% abaixo da mediana (8) — fonte de baixo volume, sem alerta"
+        "erro em 46% das consultas"
       ],
-      "jobsFound": 2,
-      "baselineMedian": 8,
-      "errorCount": 19,
+      "jobsFound": 25,
+      "baselineMedian": 2,
+      "errorCount": 25,
       "queriesRun": 54,
-      "errorRate": 0.352,
+      "errorRate": 0.463,
       "dominantError": "HTTP 403",
-      "durationMs": 7078,
-      "lastRunAt": "2026-12-16T19:48:50.536Z"
+      "durationMs": 10934,
+      "lastRunAt": "2026-12-17T22:40:48.963Z"
     },
     "catho": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 433,
-      "baselineMedian": 451.5,
+      "jobsFound": 427,
+      "baselineMedian": 448.5,
       "errorCount": 0,
-      "queriesRun": 470,
+      "queriesRun": 512,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 243677,
-      "lastRunAt": "2026-12-17T16:22:50.535Z"
+      "durationMs": 271697,
+      "lastRunAt": "2026-12-17T22:45:13.349Z"
     },
     "empregos": {
       "verdict": "ok",
       "reasons": [],
       "jobsFound": 27,
-      "baselineMedian": 28.5,
+      "baselineMedian": 28,
       "errorCount": 0,
       "queriesRun": 52,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 178959,
-      "lastRunAt": "2026-12-17T16:21:48.973Z"
+      "durationMs": 141931,
+      "lastRunAt": "2026-12-17T22:43:00.754Z"
     },
     "gupy-portal": {
       "verdict": "ok",
@@ -64,28 +63,28 @@
     "infojobs": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 87,
-      "baselineMedian": 90.5,
+      "jobsFound": 88,
+      "baselineMedian": 90,
       "errorCount": 0,
       "queriesRun": 125,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 80770,
-      "lastRunAt": "2026-12-17T16:20:08.243Z"
+      "durationMs": 82471,
+      "lastRunAt": "2026-12-17T22:42:00.855Z"
     },
     "linkedin": {
       "verdict": "degraded",
       "reasons": [
-        "erro em 40% das consultas"
+        "erro em 45% das consultas"
       ],
-      "jobsFound": 65,
-      "baselineMedian": 73,
-      "errorCount": 89,
-      "queriesRun": 223,
-      "errorRate": 0.399,
+      "jobsFound": 74,
+      "baselineMedian": 69.5,
+      "errorCount": 95,
+      "queriesRun": 213,
+      "errorRate": 0.446,
       "dominantError": "HTTP 429",
-      "durationMs": 213193,
-      "lastRunAt": "2026-12-17T16:22:26.036Z"
+      "durationMs": 197147,
+      "lastRunAt": "2026-12-17T22:43:57.992Z"
     },
     "vagas-com": {
       "verdict": "ok",
