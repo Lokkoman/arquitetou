@@ -2,15 +2,15 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 331
+      "n": 336
     },
     {
       "label": "Projetista",
-      "n": 480
+      "n": 476
     },
     {
       "label": "Cadista",
-      "n": 84
+      "n": 83
     },
     {
       "label": "Desenhista",
@@ -50,7 +50,7 @@
     },
     {
       "label": "Técnico em Edificações",
-      "n": 88
+      "n": 87
     },
     {
       "label": "Orçamentista",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 94
+      "n": 93
     },
     {
       "label": "Paisagismo",
