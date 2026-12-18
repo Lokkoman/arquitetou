@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 334
+      "n": 335
     },
     {
       "label": "Projetista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Designer de Interiores",
-      "n": 37
+      "n": 39
     },
     {
       "label": "Paisagista",
@@ -38,11 +38,11 @@
     },
     {
       "label": "Analista",
-      "n": 84
+      "n": 85
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 108
+      "n": 107
     },
     {
       "label": "Estagiário",
@@ -162,7 +162,7 @@
     },
     {
       "label": "Revit",
-      "n": 45
+      "n": 44
     },
     {
       "label": "BIM",
