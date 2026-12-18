@@ -6,15 +6,15 @@
     },
     {
       "label": "Projetista",
-      "n": 476
+      "n": 481
     },
     {
       "label": "Cadista",
-      "n": 83
+      "n": 82
     },
     {
       "label": "Desenhista",
-      "n": 141
+      "n": 142
     },
     {
       "label": "Designer de Interiores",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 85
+      "n": 84
     },
     {
       "label": "Assistente / Auxiliar",
@@ -50,7 +50,7 @@
     },
     {
       "label": "Técnico em Edificações",
-      "n": 87
+      "n": 85
     },
     {
       "label": "Orçamentista",
@@ -68,7 +68,7 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Projeto executivo",
@@ -80,7 +80,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 8
+      "n": 9
     },
     {
       "label": "Licenciamento",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Levantamento / as built",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Orçamento / quantitativos",
@@ -108,7 +108,7 @@
     },
     {
       "label": "Avaliação de imóveis",
-      "n": 3
+      "n": 2
     },
     {
       "label": "Restauro / retrofit",
@@ -116,7 +116,7 @@
     },
     {
       "label": "Sustentabilidade / LEED",
-      "n": 3
+      "n": 4
     },
     {
       "label": "Maquete / renderização",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 98
+      "n": 99
     },
     {
       "label": "Paisagismo",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Loteamento / parcelamento",
@@ -140,7 +140,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 81
+      "n": 84
     },
     {
       "label": "SketchUp",
-      "n": 29
+      "n": 31
     },
     {
       "label": "ArchiCAD",
@@ -162,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 44
+      "n": 46
     },
     {
       "label": "BIM",
-      "n": 84
+      "n": 85
     }
   ]
 }
