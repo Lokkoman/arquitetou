@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T06:07:00.726Z",
+  "generatedAt": "2026-12-19T15:34:25.699Z",
   "ok": false,
   "alerts": [
     "bne: DEGRADED — erro em 33% das consultas; 50% abaixo da mediana (2) — fonte de baixo volume, sem alerta",
-    "linkedin: DEGRADED — erro em 54% das consultas"
+    "linkedin: DEGRADED — erro em 34% das consultas"
   ],
   "needsReprocess": [
     "bne",
@@ -29,13 +29,13 @@
       "verdict": "ok",
       "reasons": [],
       "jobsFound": 427,
-      "baselineMedian": 433.5,
+      "baselineMedian": 430,
       "errorCount": 0,
       "queriesRun": 512,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 286736,
-      "lastRunAt": "2026-12-19T06:01:45.832Z"
+      "durationMs": 278876,
+      "lastRunAt": "2026-12-19T15:27:56.119Z"
     },
     "empregos": {
       "verdict": "ok",
@@ -46,8 +46,8 @@
       "queriesRun": 52,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 171516,
-      "lastRunAt": "2026-12-19T05:59:48.316Z"
+      "durationMs": 147315,
+      "lastRunAt": "2026-12-19T15:25:46.204Z"
     },
     "gupy-portal": {
       "verdict": "ok",
@@ -64,28 +64,28 @@
     "infojobs": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 89,
+      "jobsFound": 87,
       "baselineMedian": 88,
       "errorCount": 0,
       "queriesRun": 125,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 85765,
-      "lastRunAt": "2026-12-19T05:58:23.243Z"
+      "durationMs": 94744,
+      "lastRunAt": "2026-12-19T15:24:56.517Z"
     },
     "linkedin": {
       "verdict": "degraded",
       "reasons": [
-        "erro em 54% das consultas"
+        "erro em 34% das consultas"
       ],
-      "jobsFound": 65,
-      "baselineMedian": 69.5,
-      "errorCount": 102,
-      "queriesRun": 190,
-      "errorRate": 0.537,
+      "jobsFound": 67,
+      "baselineMedian": 65.5,
+      "errorCount": 87,
+      "queriesRun": 254,
+      "errorRate": 0.343,
       "dominantError": "HTTP 429",
-      "durationMs": 173407,
-      "lastRunAt": "2026-12-19T05:59:50.690Z"
+      "durationMs": 233254,
+      "lastRunAt": "2026-12-19T15:27:14.875Z"
     },
     "vagas-com": {
       "verdict": "ok",
