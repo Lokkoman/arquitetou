@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 332
+      "n": 336
     },
     {
       "label": "Projetista",
-      "n": 476
+      "n": 477
     },
     {
       "label": "Cadista",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 96
+      "n": 95
     },
     {
       "label": "Paisagismo",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 81
+      "n": 80
     },
     {
       "label": "SketchUp",
-      "n": 24
+      "n": 23
     },
     {
       "label": "ArchiCAD",
@@ -162,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 45
+      "n": 43
     },
     {
       "label": "BIM",
-      "n": 86
+      "n": 85
     }
   ]
 }
