@@ -2,7 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 331
+      "n": 332
+    },
+    {
+      "label": "Urbanista",
+      "n": 1
     },
     {
       "label": "Projetista",
@@ -18,7 +22,7 @@
     },
     {
       "label": "Designer de Interiores",
-      "n": 28
+      "n": 26
     },
     {
       "label": "Paisagista",
@@ -46,7 +50,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 236
+      "n": 235
     },
     {
       "label": "Técnico em Edificações",
@@ -68,7 +72,7 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Projeto executivo",
@@ -80,7 +84,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 8
+      "n": 9
     },
     {
       "label": "Licenciamento",
@@ -124,7 +128,7 @@
     },
     {
       "label": "Interiores",
-      "n": 94
+      "n": 95
     },
     {
       "label": "Paisagismo",
@@ -140,7 +144,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -150,7 +154,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 77
+      "n": 78
     },
     {
       "label": "SketchUp",
@@ -162,7 +166,7 @@
     },
     {
       "label": "Revit",
-      "n": 44
+      "n": 43
     },
     {
       "label": "BIM",
