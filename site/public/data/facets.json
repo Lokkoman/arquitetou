@@ -84,7 +84,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Licenciamento",
@@ -128,7 +128,7 @@
     },
     {
       "label": "Interiores",
-      "n": 95
+      "n": 94
     },
     {
       "label": "Paisagismo",
@@ -144,7 +144,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -154,11 +154,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 78
+      "n": 76
     },
     {
       "label": "SketchUp",
-      "n": 23
+      "n": 22
     },
     {
       "label": "ArchiCAD",
@@ -166,7 +166,7 @@
     },
     {
       "label": "Revit",
-      "n": 43
+      "n": 42
     },
     {
       "label": "BIM",
