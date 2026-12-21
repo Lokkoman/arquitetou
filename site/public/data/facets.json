@@ -2,15 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 332
-    },
-    {
-      "label": "Urbanista",
-      "n": 1
+      "n": 333
     },
     {
       "label": "Projetista",
-      "n": 473
+      "n": 479
     },
     {
       "label": "Cadista",
@@ -22,7 +18,7 @@
     },
     {
       "label": "Designer de Interiores",
-      "n": 26
+      "n": 37
     },
     {
       "label": "Paisagista",
@@ -72,7 +68,7 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Projeto executivo",
@@ -96,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
@@ -124,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 8
+      "n": 9
     },
     {
       "label": "Interiores",
-      "n": 94
+      "n": 97
     },
     {
       "label": "Paisagismo",
@@ -136,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Loteamento / parcelamento",
@@ -154,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 76
+      "n": 80
     },
     {
       "label": "SketchUp",
-      "n": 22
+      "n": 29
     },
     {
       "label": "ArchiCAD",
@@ -166,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 42
+      "n": 43
     },
     {
       "label": "BIM",
-      "n": 86
+      "n": 85
     }
   ]
 }
