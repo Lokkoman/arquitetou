@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 332
+      "n": 331
     },
     {
       "label": "Projetista",
-      "n": 484
+      "n": 474
     },
     {
       "label": "Cadista",
@@ -14,11 +14,11 @@
     },
     {
       "label": "Desenhista",
-      "n": 139
+      "n": 140
     },
     {
       "label": "Designer de Interiores",
-      "n": 38
+      "n": 25
     },
     {
       "label": "Paisagista",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 85
+      "n": 86
     },
     {
       "label": "Assistente / Auxiliar",
@@ -72,7 +72,7 @@
     },
     {
       "label": "Projeto executivo",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Projeto legal / aprovação",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 13
+      "n": 16
     },
     {
       "label": "Levantamento / as built",
-      "n": 1
+      "n": 2
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 27
+      "n": 28
     },
     {
       "label": "Orçamento / quantitativos",
@@ -120,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Interiores",
-      "n": 98
+      "n": 94
     },
     {
       "label": "Paisagismo",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 75
+      "n": 73
     },
     {
       "label": "SketchUp",
-      "n": 28
+      "n": 21
     },
     {
       "label": "ArchiCAD",
@@ -162,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 43
+      "n": 42
     },
     {
       "label": "BIM",
-      "n": 84
+      "n": 85
     }
   ]
 }
