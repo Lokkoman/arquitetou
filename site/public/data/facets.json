@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 333
+      "n": 335
     },
     {
       "label": "Projetista",
-      "n": 483
+      "n": 475
     },
     {
       "label": "Cadista",
@@ -14,11 +14,11 @@
     },
     {
       "label": "Desenhista",
-      "n": 140
+      "n": 139
     },
     {
       "label": "Designer de Interiores",
-      "n": 37
+      "n": 25
     },
     {
       "label": "Paisagista",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 86
+      "n": 85
     },
     {
       "label": "Assistente / Auxiliar",
@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 235
+      "n": 234
     },
     {
       "label": "Técnico em Edificações",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 37
+      "n": 36
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -80,7 +80,7 @@
     },
     {
       "label": "Legalização / regularização",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Licenciamento",
@@ -120,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 9
+      "n": 8
     },
     {
       "label": "Interiores",
-      "n": 99
+      "n": 94
     },
     {
       "label": "Paisagismo",
@@ -140,7 +140,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 81
+      "n": 75
     },
     {
       "label": "SketchUp",
-      "n": 30
+      "n": 22
     },
     {
       "label": "ArchiCAD",
@@ -162,7 +162,7 @@
     },
     {
       "label": "Revit",
-      "n": 45
+      "n": 42
     },
     {
       "label": "BIM",
