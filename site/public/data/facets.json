@@ -2,19 +2,19 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 333
+      "n": 330
     },
     {
       "label": "Projetista",
-      "n": 471
+      "n": 472
     },
     {
       "label": "Cadista",
-      "n": 80
+      "n": 79
     },
     {
       "label": "Desenhista",
-      "n": 140
+      "n": 139
     },
     {
       "label": "Designer de Interiores",
@@ -42,11 +42,11 @@
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 101
+      "n": 102
     },
     {
       "label": "Estagiário",
-      "n": 231
+      "n": 230
     },
     {
       "label": "Técnico em Edificações",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Restauro / retrofit",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Sustentabilidade / LEED",
