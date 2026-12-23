@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 331
+      "n": 333
     },
     {
       "label": "Projetista",
-      "n": 476
+      "n": 471
     },
     {
       "label": "Cadista",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 87
+      "n": 86
     },
     {
       "label": "Assistente / Auxiliar",
@@ -46,11 +46,11 @@
     },
     {
       "label": "Estagiário",
-      "n": 232
+      "n": 231
     },
     {
       "label": "Técnico em Edificações",
-      "n": 80
+      "n": 82
     },
     {
       "label": "Orçamentista",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 15
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Orçamento / quantitativos",
@@ -112,7 +112,7 @@
     },
     {
       "label": "Restauro / retrofit",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Sustentabilidade / LEED",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 94
+      "n": 92
     },
     {
       "label": "Paisagismo",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 71
+      "n": 70
     },
     {
       "label": "SketchUp",
@@ -162,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 42
+      "n": 40
     },
     {
       "label": "BIM",
-      "n": 85
+      "n": 84
     }
   ]
 }
