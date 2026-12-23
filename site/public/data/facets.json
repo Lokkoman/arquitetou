@@ -6,7 +6,7 @@
     },
     {
       "label": "Projetista",
-      "n": 474
+      "n": 476
     },
     {
       "label": "Cadista",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 86
+      "n": 87
     },
     {
       "label": "Assistente / Auxiliar",
@@ -92,11 +92,11 @@
     },
     {
       "label": "Compatibilização",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Levantamento / as built",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Acompanhamento de obra",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 73
+      "n": 71
     },
     {
       "label": "SketchUp",
