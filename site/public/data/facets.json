@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 330
+      "n": 334
     },
     {
       "label": "Projetista",
@@ -92,11 +92,11 @@
     },
     {
       "label": "Compatibilização",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Levantamento / as built",
-      "n": 1
+      "n": 2
     },
     {
       "label": "Acompanhamento de obra",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Loteamento / parcelamento",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 70
+      "n": 71
     },
     {
       "label": "SketchUp",
