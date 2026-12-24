@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 330
+      "n": 329
     },
     {
       "label": "Projetista",
-      "n": 471
+      "n": 472
     },
     {
       "label": "Cadista",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 138
     },
     {
       "label": "Designer de Interiores",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 35
+      "n": 36
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 16
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Orçamento / quantitativos",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 71
+      "n": 69
     },
     {
       "label": "SketchUp",
-      "n": 21
+      "n": 20
     },
     {
       "label": "ArchiCAD",
@@ -162,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 41
+      "n": 40
     },
     {
       "label": "BIM",
-      "n": 85
+      "n": 84
     }
   ]
 }
