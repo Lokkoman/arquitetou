@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 334
+      "n": 330
     },
     {
       "label": "Projetista",
-      "n": 472
+      "n": 471
     },
     {
       "label": "Cadista",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 139
+      "n": 137
     },
     {
       "label": "Designer de Interiores",
@@ -38,15 +38,15 @@
     },
     {
       "label": "Analista",
-      "n": 86
+      "n": 85
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 102
+      "n": 100
     },
     {
       "label": "Estagiário",
-      "n": 230
+      "n": 229
     },
     {
       "label": "Técnico em Edificações",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 14
+      "n": 16
     },
     {
       "label": "Levantamento / as built",
@@ -100,7 +100,7 @@
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 27
+      "n": 28
     },
     {
       "label": "Orçamento / quantitativos",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Loteamento / parcelamento",
@@ -162,11 +162,11 @@
     },
     {
       "label": "Revit",
-      "n": 40
+      "n": 41
     },
     {
       "label": "BIM",
-      "n": 84
+      "n": 85
     }
   ]
 }
