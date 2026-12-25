@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 327
+      "n": 326
     },
     {
       "label": "Projetista",
-      "n": 470
+      "n": 469
     },
     {
       "label": "Cadista",
@@ -42,7 +42,7 @@
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 101
+      "n": 100
     },
     {
       "label": "Estagiário",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 13
+      "n": 15
     },
     {
       "label": "Levantamento / as built",
-      "n": 1
+      "n": 2
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 27
+      "n": 28
     },
     {
       "label": "Orçamento / quantitativos",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 69
+      "n": 70
     },
     {
       "label": "SketchUp",
