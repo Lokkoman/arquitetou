@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T07:05:11.904Z",
+  "generatedAt": "2026-12-26T16:12:32.712Z",
   "ok": false,
   "alerts": [
     "bne: DEGRADED — erro em 35% das consultas; 50% abaixo da mediana (2) — fonte de baixo volume, sem alerta",
-    "linkedin: DEGRADED — erro em 33% das consultas"
+    "linkedin: DEGRADED — erro em 63% das consultas"
   ],
   "needsReprocess": [
     "bne",
@@ -29,25 +29,25 @@
       "verdict": "ok",
       "reasons": [],
       "jobsFound": 397,
-      "baselineMedian": 406,
+      "baselineMedian": 404,
       "errorCount": 0,
       "queriesRun": 463,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 261881,
-      "lastRunAt": "2026-12-26T07:04:52.157Z"
+      "durationMs": 234398,
+      "lastRunAt": "2026-12-26T16:06:58.241Z"
     },
     "empregos": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 24,
+      "jobsFound": 23,
       "baselineMedian": 23,
       "errorCount": 0,
       "queriesRun": 52,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 152977,
-      "lastRunAt": "2026-12-26T07:03:01.021Z"
+      "durationMs": 152029,
+      "lastRunAt": "2026-12-26T16:05:36.462Z"
     },
     "gupy-portal": {
       "verdict": "ok",
@@ -64,28 +64,28 @@
     "infojobs": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 85,
-      "baselineMedian": 84.5,
+      "jobsFound": 86,
+      "baselineMedian": 85,
       "errorCount": 0,
       "queriesRun": 125,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 100230,
-      "lastRunAt": "2026-12-26T07:02:15.316Z"
+      "durationMs": 79983,
+      "lastRunAt": "2026-12-26T16:04:23.677Z"
     },
     "linkedin": {
       "verdict": "degraded",
       "reasons": [
-        "erro em 33% das consultas"
+        "erro em 63% das consultas"
       ],
-      "jobsFound": 70,
+      "jobsFound": 47,
       "baselineMedian": 65.5,
-      "errorCount": 86,
-      "queriesRun": 257,
-      "errorRate": 0.335,
+      "errorCount": 107,
+      "queriesRun": 171,
+      "errorRate": 0.626,
       "dominantError": "HTTP 429",
-      "durationMs": 229149,
-      "lastRunAt": "2026-12-26T07:04:16.210Z"
+      "durationMs": 148669,
+      "lastRunAt": "2026-12-26T16:05:31.973Z"
     },
     "vagas-com": {
       "verdict": "ok",

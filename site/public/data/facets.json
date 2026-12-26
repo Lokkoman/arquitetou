@@ -10,11 +10,11 @@
     },
     {
       "label": "Cadista",
-      "n": 78
+      "n": 79
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 140
     },
     {
       "label": "Designer de Interiores",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 85
+      "n": 84
     },
     {
       "label": "Assistente / Auxiliar",
@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 230
+      "n": 229
     },
     {
       "label": "Técnico em Edificações",
@@ -166,7 +166,7 @@
     },
     {
       "label": "BIM",
-      "n": 85
+      "n": 84
     }
   ]
 }
