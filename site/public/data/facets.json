@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 229
+      "n": 230
     },
     {
       "label": "Técnico em Edificações",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 15
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Orçamento / quantitativos",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 70
+      "n": 69
     },
     {
       "label": "SketchUp",
@@ -166,7 +166,7 @@
     },
     {
       "label": "BIM",
-      "n": 84
+      "n": 85
     }
   ]
 }
