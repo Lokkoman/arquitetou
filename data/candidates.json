@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:57:28.843Z",
+  "generatedAt": "2026-12-27T14:14:03.349Z",
   "note": "Gemini falhou: Gemini HTTP 429: {\"error\":{\"code\":429,\"message\":\"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. ",
   "candidates": [
     {
@@ -14,7 +14,7 @@
       "adopted": false,
       "probe": {
         "url": "https://www.empregos.com.br/vagas/arquiteto",
-        "checkedAt": "2026-12-20T13:01:46.266Z",
+        "checkedAt": "2026-12-27T14:14:00.892Z",
         "robots": {
           "status": 200,
           "protected": false,
@@ -22,13 +22,13 @@
           "note": null
         },
         "status": 200,
-        "ms": 1420,
+        "ms": 1608,
         "signals": {
           "contentType": "text/html;charset=utf-8",
-          "htmlBytes": 536190,
-          "textChars": 55852,
+          "htmlBytes": 521283,
+          "textChars": 41108,
           "scriptSrcCount": 1,
-          "listingHits": 192,
+          "listingHits": 179,
           "isJson": false,
           "hasJobPosting": false,
           "hasEmbeddedJson": true,
@@ -52,7 +52,7 @@
       "adopted": false,
       "probe": {
         "url": "https://www.trabalhabrasil.com.br/vagas-de-emprego/arquiteto",
-        "checkedAt": "2026-12-20T13:01:47.694Z",
+        "checkedAt": "2026-12-27T14:14:02.511Z",
         "robots": {
           "status": 200,
           "protected": false,
@@ -60,11 +60,11 @@
           "note": null
         },
         "status": 200,
-        "ms": 1225,
+        "ms": 830,
         "signals": {
           "contentType": "text/html; charset=utf-8",
-          "htmlBytes": 369348,
-          "textChars": 4258,
+          "htmlBytes": 374346,
+          "textChars": 4382,
           "scriptSrcCount": 12,
           "listingHits": 31,
           "isJson": false,
