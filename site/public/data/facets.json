@@ -14,11 +14,11 @@
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 138
     },
     {
       "label": "Designer de Interiores",
-      "n": 25
+      "n": 35
     },
     {
       "label": "Paisagista",
@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 229
+      "n": 227
     },
     {
       "label": "Técnico em Edificações",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 69
+      "n": 68
     },
     {
       "label": "SketchUp",
