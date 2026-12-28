@@ -6,15 +6,15 @@
     },
     {
       "label": "Projetista",
-      "n": 466
+      "n": 465
     },
     {
       "label": "Cadista",
-      "n": 78
+      "n": 80
     },
     {
       "label": "Desenhista",
-      "n": 138
+      "n": 142
     },
     {
       "label": "Designer de Interiores",
@@ -46,7 +46,7 @@
     },
     {
       "label": "Estagiário",
-      "n": 226
+      "n": 225
     },
     {
       "label": "Técnico em Edificações",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 35
+      "n": 36
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -68,11 +68,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 11
+      "n": 10
     },
     {
       "label": "Projeto executivo",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Projeto legal / aprovação",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Levantamento / as built",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 90
+      "n": 89
     },
     {
       "label": "Paisagismo",
@@ -140,7 +140,7 @@
     },
     {
       "label": "HIS / habitação social",
-      "n": 11
+      "n": 10
     },
     {
       "label": "Due diligence / georreferenciamento",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 68
+      "n": 67
     },
     {
       "label": "SketchUp",
@@ -162,7 +162,7 @@
     },
     {
       "label": "Revit",
-      "n": 40
+      "n": 39
     },
     {
       "label": "BIM",

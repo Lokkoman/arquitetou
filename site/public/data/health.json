@@ -1,12 +1,14 @@
 {
-  "generatedAt": "2026-12-27T22:58:21.648Z",
+  "generatedAt": "2026-12-28T07:58:42.193Z",
   "ok": false,
   "alerts": [
     "bne: DEGRADED — erro em 37% das consultas",
-    "linkedin: DEGRADED — erro em 31% das consultas"
+    "empregos: FAILED — erro em 100% das consultas; 83% abaixo da mediana (23)",
+    "linkedin: DEGRADED — erro em 49% das consultas"
   ],
   "needsReprocess": [
     "bne",
+    "empregos",
     "linkedin"
   ],
   "sources": {
@@ -27,26 +29,29 @@
     "catho": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 400,
+      "jobsFound": 398,
       "baselineMedian": 397,
       "errorCount": 0,
-      "queriesRun": 463,
+      "queriesRun": 460,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 235576,
-      "lastRunAt": "2026-12-27T22:51:12.629Z"
+      "durationMs": 255321,
+      "lastRunAt": "2026-12-28T07:53:10.279Z"
     },
     "empregos": {
-      "verdict": "ok",
-      "reasons": [],
-      "jobsFound": 23,
+      "verdict": "failed",
+      "reasons": [
+        "erro em 100% das consultas",
+        "83% abaixo da mediana (23)"
+      ],
+      "jobsFound": 4,
       "baselineMedian": 23,
-      "errorCount": 0,
-      "queriesRun": 52,
-      "errorRate": 0,
-      "dominantError": null,
-      "durationMs": 180077,
-      "lastRunAt": "2026-12-27T22:50:18.830Z"
+      "errorCount": 15,
+      "queriesRun": 3,
+      "errorRate": 1,
+      "dominantError": "HTTP 429",
+      "durationMs": 32499,
+      "lastRunAt": "2026-12-28T07:49:23.008Z"
     },
     "gupy-portal": {
       "verdict": "ok",
@@ -75,16 +80,16 @@
     "linkedin": {
       "verdict": "degraded",
       "reasons": [
-        "erro em 31% das consultas"
+        "erro em 49% das consultas"
       ],
-      "jobsFound": 63,
+      "jobsFound": 61,
       "baselineMedian": 64,
-      "errorCount": 82,
-      "queriesRun": 268,
-      "errorRate": 0.306,
+      "errorCount": 98,
+      "queriesRun": 202,
+      "errorRate": 0.485,
       "dominantError": "HTTP 429",
-      "durationMs": 241046,
-      "lastRunAt": "2026-12-27T22:51:20.978Z"
+      "durationMs": 178277,
+      "lastRunAt": "2026-12-28T07:51:40.994Z"
     },
     "vagas-com": {
       "verdict": "ok",
