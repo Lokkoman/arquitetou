@@ -2,19 +2,19 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 325
+      "n": 322
     },
     {
       "label": "Projetista",
-      "n": 465
+      "n": 462
     },
     {
       "label": "Cadista",
-      "n": 80
+      "n": 77
     },
     {
       "label": "Desenhista",
-      "n": 142
+      "n": 137
     },
     {
       "label": "Designer de Interiores",
@@ -30,7 +30,7 @@
     },
     {
       "label": "Coordenador de Projetos",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Gerente de Projetos",
@@ -38,19 +38,19 @@
     },
     {
       "label": "Analista",
-      "n": 83
+      "n": 82
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 100
+      "n": 101
     },
     {
       "label": "Estagiário",
-      "n": 225
+      "n": 226
     },
     {
       "label": "Técnico em Edificações",
-      "n": 82
+      "n": 80
     },
     {
       "label": "Orçamentista",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 36
+      "n": 35
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -72,7 +72,7 @@
     },
     {
       "label": "Projeto executivo",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Projeto legal / aprovação",
@@ -92,7 +92,7 @@
     },
     {
       "label": "Compatibilização",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 89
+      "n": 88
     },
     {
       "label": "Paisagismo",
@@ -166,7 +166,7 @@
     },
     {
       "label": "BIM",
-      "n": 83
+      "n": 81
     }
   ]
 }
