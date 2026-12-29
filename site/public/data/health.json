@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T04:13:19.136Z",
+  "generatedAt": "2026-12-29T17:55:57.500Z",
   "ok": false,
   "alerts": [
     "bne: DEGRADED — erro em 37% das consultas",
-    "linkedin: DEGRADED — erro em 37% das consultas"
+    "linkedin: DEGRADED — erro em 46% das consultas"
   ],
   "needsReprocess": [
     "bne",
@@ -27,14 +27,14 @@
     "catho": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 387,
+      "jobsFound": 388,
       "baselineMedian": 397,
       "errorCount": 0,
-      "queriesRun": 458,
+      "queriesRun": 505,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 260972,
-      "lastRunAt": "2026-12-29T04:12:56.261Z"
+      "durationMs": 289503,
+      "lastRunAt": "2026-12-29T17:50:26.723Z"
     },
     "empregos": {
       "verdict": "ok",
@@ -45,8 +45,8 @@
       "queriesRun": 52,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 144209,
-      "lastRunAt": "2026-12-29T04:11:00.858Z"
+      "durationMs": 140375,
+      "lastRunAt": "2026-12-29T17:47:42.685Z"
     },
     "gupy-portal": {
       "verdict": "ok",
@@ -69,22 +69,22 @@
       "queriesRun": 125,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 77621,
-      "lastRunAt": "2026-12-29T04:10:01.328Z"
+      "durationMs": 83554,
+      "lastRunAt": "2026-12-29T17:46:50.460Z"
     },
     "linkedin": {
       "verdict": "degraded",
       "reasons": [
-        "erro em 37% das consultas"
+        "erro em 46% das consultas"
       ],
-      "jobsFound": 50,
-      "baselineMedian": 63,
-      "errorCount": 87,
-      "queriesRun": 237,
-      "errorRate": 0.367,
+      "jobsFound": 59,
+      "baselineMedian": 62,
+      "errorCount": 99,
+      "queriesRun": 216,
+      "errorRate": 0.458,
       "dominantError": "HTTP 429",
-      "durationMs": 254006,
-      "lastRunAt": "2026-12-29T04:12:51.421Z"
+      "durationMs": 212267,
+      "lastRunAt": "2026-12-29T17:48:54.915Z"
     },
     "vagas-com": {
       "verdict": "ok",

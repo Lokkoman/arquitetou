@@ -2,19 +2,19 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 322
+      "n": 323
     },
     {
       "label": "Projetista",
-      "n": 463
+      "n": 467
     },
     {
       "label": "Cadista",
-      "n": 77
+      "n": 79
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 141
     },
     {
       "label": "Designer de Interiores",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 82
+      "n": 83
     },
     {
       "label": "Assistente / Auxiliar",
@@ -68,11 +68,11 @@
   "scope": [
     {
       "label": "Projeto arquitetônico",
-      "n": 10
+      "n": 8
     },
     {
       "label": "Projeto executivo",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Projeto legal / aprovação",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 15
+      "n": 13
     },
     {
       "label": "Levantamento / as built",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 28
+      "n": 25
     },
     {
       "label": "Orçamento / quantitativos",
@@ -108,7 +108,7 @@
     },
     {
       "label": "Avaliação de imóveis",
-      "n": 2
+      "n": 1
     },
     {
       "label": "Restauro / retrofit",
@@ -120,7 +120,7 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 8
+      "n": 7
     },
     {
       "label": "Interiores",
@@ -150,11 +150,11 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 68
+      "n": 65
     },
     {
       "label": "SketchUp",
-      "n": 20
+      "n": 19
     },
     {
       "label": "ArchiCAD",
@@ -162,7 +162,7 @@
     },
     {
       "label": "Revit",
-      "n": 39
+      "n": 38
     },
     {
       "label": "BIM",
