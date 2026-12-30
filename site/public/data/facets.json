@@ -2,19 +2,19 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 325
+      "n": 324
     },
     {
       "label": "Projetista",
-      "n": 464
+      "n": 461
     },
     {
       "label": "Cadista",
-      "n": 77
+      "n": 78
     },
     {
       "label": "Desenhista",
-      "n": 137
+      "n": 138
     },
     {
       "label": "Designer de Interiores",
@@ -38,11 +38,11 @@
     },
     {
       "label": "Analista",
-      "n": 81
+      "n": 80
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 100
+      "n": 95
     },
     {
       "label": "Estagiário",
@@ -50,7 +50,7 @@
     },
     {
       "label": "Técnico em Edificações",
-      "n": 82
+      "n": 81
     },
     {
       "label": "Orçamentista",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 36
+      "n": 35
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -120,11 +120,11 @@
     },
     {
       "label": "Maquete / renderização",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Interiores",
-      "n": 89
+      "n": 90
     },
     {
       "label": "Paisagismo",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 7
+      "n": 6
     },
     {
       "label": "Loteamento / parcelamento",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 65
+      "n": 64
     },
     {
       "label": "SketchUp",
