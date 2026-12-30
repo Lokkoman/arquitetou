@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 321
+      "n": 325
     },
     {
       "label": "Projetista",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 35
+      "n": 36
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -124,7 +124,7 @@
     },
     {
       "label": "Interiores",
-      "n": 88
+      "n": 89
     },
     {
       "label": "Paisagismo",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Planejamento urbano",
-      "n": 6
+      "n": 7
     },
     {
       "label": "Loteamento / parcelamento",
