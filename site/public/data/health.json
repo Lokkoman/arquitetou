@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T07:51:58.595Z",
+  "generatedAt": "2026-12-31T17:52:20.655Z",
   "ok": false,
   "alerts": [
     "bne: DEGRADED — erro em 37% das consultas",
-    "linkedin: FAILED — erro em 100% das consultas; 63% abaixo da mediana (59.5)"
+    "linkedin: FAILED — erro em 100% das consultas"
   ],
   "needsReprocess": [
     "bne",
@@ -27,14 +27,14 @@
     "catho": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 387,
-      "baselineMedian": 392,
+      "jobsFound": 388,
+      "baselineMedian": 390,
       "errorCount": 0,
       "queriesRun": 505,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 284243,
-      "lastRunAt": "2026-12-31T07:49:29.791Z"
+      "durationMs": 259626,
+      "lastRunAt": "2026-12-31T17:48:17.983Z"
     },
     "empregos": {
       "verdict": "ok",
@@ -45,8 +45,8 @@
       "queriesRun": 52,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 181321,
-      "lastRunAt": "2026-12-31T07:47:35.919Z"
+      "durationMs": 141659,
+      "lastRunAt": "2026-12-31T17:46:18.530Z"
     },
     "gupy-portal": {
       "verdict": "ok",
@@ -63,29 +63,28 @@
     "infojobs": {
       "verdict": "ok",
       "reasons": [],
-      "jobsFound": 88,
+      "jobsFound": 85,
       "baselineMedian": 86,
       "errorCount": 0,
       "queriesRun": 125,
       "errorRate": 0,
       "dominantError": null,
-      "durationMs": 84305,
-      "lastRunAt": "2026-12-31T07:45:59.860Z"
+      "durationMs": 89297,
+      "lastRunAt": "2026-12-31T17:45:23.387Z"
     },
     "linkedin": {
       "verdict": "failed",
       "reasons": [
-        "erro em 100% das consultas",
-        "63% abaixo da mediana (59.5)"
+        "erro em 100% das consultas"
       ],
-      "jobsFound": 22,
-      "baselineMedian": 59.5,
-      "errorCount": 127,
-      "queriesRun": 35,
+      "jobsFound": 41,
+      "baselineMedian": 55.5,
+      "errorCount": 121,
+      "queriesRun": 87,
       "errorRate": 1,
       "dominantError": "HTTP 429",
-      "durationMs": 22901,
-      "lastRunAt": "2026-12-31T07:44:55.461Z"
+      "durationMs": 77693,
+      "lastRunAt": "2026-12-31T17:45:19.956Z"
     },
     "vagas-com": {
       "verdict": "ok",
