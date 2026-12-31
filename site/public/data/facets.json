@@ -2,11 +2,11 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 322
+      "n": 320
     },
     {
       "label": "Projetista",
-      "n": 462
+      "n": 461
     },
     {
       "label": "Cadista",
@@ -14,7 +14,7 @@
     },
     {
       "label": "Desenhista",
-      "n": 140
+      "n": 139
     },
     {
       "label": "Designer de Interiores",
@@ -38,11 +38,11 @@
     },
     {
       "label": "Analista",
-      "n": 80
+      "n": 79
     },
     {
       "label": "Assistente / Auxiliar",
-      "n": 95
+      "n": 94
     },
     {
       "label": "Estagiário",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 36
+      "n": 35
     },
     {
       "label": "Fiscal / Mestre de Obras",
