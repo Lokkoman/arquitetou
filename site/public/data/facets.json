@@ -2,7 +2,7 @@
   "roles": [
     {
       "label": "Arquiteto(a)",
-      "n": 317
+      "n": 315
     },
     {
       "label": "Projetista",
@@ -18,7 +18,7 @@
     },
     {
       "label": "Designer de Interiores",
-      "n": 26
+      "n": 25
     },
     {
       "label": "Paisagista",
@@ -26,7 +26,7 @@
     },
     {
       "label": "Modelador BIM",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Coordenador de Projetos",
@@ -38,7 +38,7 @@
     },
     {
       "label": "Analista",
-      "n": 78
+      "n": 79
     },
     {
       "label": "Assistente / Auxiliar",
@@ -58,7 +58,7 @@
     },
     {
       "label": "Consultor / Especialista",
-      "n": 34
+      "n": 33
     },
     {
       "label": "Fiscal / Mestre de Obras",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 64
+      "n": 63
     },
     {
       "label": "SketchUp",
@@ -166,7 +166,7 @@
     },
     {
       "label": "BIM",
-      "n": 81
+      "n": 80
     }
   ]
 }
