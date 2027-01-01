@@ -6,15 +6,15 @@
     },
     {
       "label": "Projetista",
-      "n": 456
+      "n": 458
     },
     {
       "label": "Cadista",
-      "n": 77
+      "n": 78
     },
     {
       "label": "Desenhista",
-      "n": 136
+      "n": 139
     },
     {
       "label": "Designer de Interiores",
@@ -92,15 +92,15 @@
     },
     {
       "label": "Compatibilização",
-      "n": 13
+      "n": 15
     },
     {
       "label": "Levantamento / as built",
-      "n": 1
+      "n": 2
     },
     {
       "label": "Acompanhamento de obra",
-      "n": 24
+      "n": 25
     },
     {
       "label": "Orçamento / quantitativos",
@@ -150,7 +150,7 @@
   "tools": [
     {
       "label": "AutoCAD",
-      "n": 64
+      "n": 65
     },
     {
       "label": "SketchUp",
